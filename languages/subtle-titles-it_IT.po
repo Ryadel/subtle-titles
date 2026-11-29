@@ -1,0 +1,676 @@
+# Italian translation of Subtle Titles.
+# Copyright (C) 2026 Ryadel
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Subtle Titles 0.1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/Ryadel/subtle-titles/issues\n"
+"Last-Translator: Ryadel\n"
+"Language-Team: Italiano\n"
+"Language: it_IT\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-29T14:08:13+00:00\n"
+"PO-Revision-Date: 2026-11-29T14:08:13+00:00
+"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: subtle-titles\n"
+
+#. Plugin Name of the plugin
+#: subtle-titles.php
+msgid "Subtle Titles"
+msgstr "Subtle Titles"
+
+#. Plugin URI of the plugin
+#: subtle-titles.php
+msgid "https://github.com/Ryadel/subtle-titles"
+msgstr "https://github.com/Ryadel/subtle-titles"
+
+#. Description of the plugin
+#: subtle-titles.php
+msgid "Editorial fields for your posts: kicker, subtitle, summary, epilogue or your own, shown without writing code. Reads the data of Subtitles, WP Subtitle, Secondary Title and KIA Subtitle."
+msgstr "Campi editoriali per i tuoi articoli: occhiello, sottotitolo, sommario, epilogo o campi tuoi, mostrati senza scrivere codice. Legge i dati di Subtitles, WP Subtitle, Secondary Title e KIA Subtitle."
+
+#. Author of the plugin
+#: subtle-titles.php
+msgid "Ryadel"
+msgstr "Ryadel"
+
+#. Author URI of the plugin
+#: subtle-titles.php
+msgid "https://www.ryadel.com/"
+msgstr "https://www.ryadel.com/"
+
+#: src/Admin/Settings_Page.php:54
+#: src/Admin/Settings_Page.php:299
+#: js/editor.js:101
+msgid "Editorial fields"
+msgstr "Campi editoriali"
+
+#: src/Admin/Settings_Page.php:108
+msgid "Settings"
+msgstr "Impostazioni"
+
+#: src/Admin/Settings_Page.php:141
+msgid "None (manual use only)"
+msgstr "Nessuna (solo uso manuale)"
+
+#: src/Admin/Settings_Page.php:142
+#: src/Admin/Settings_Page.php:147
+msgid "Above the title"
+msgstr "Sopra il titolo"
+
+#: src/Admin/Settings_Page.php:143
+#: src/Admin/Settings_Page.php:148
+msgid "Inside the title, after the text"
+msgstr "Dentro il titolo, dopo il testo"
+
+#: src/Admin/Settings_Page.php:144
+#: src/Admin/Settings_Page.php:149
+msgid "Below the title"
+msgstr "Sotto il titolo"
+
+#: src/Admin/Settings_Page.php:145
+#: src/Admin/Settings_Page.php:205
+msgid "Before the content"
+msgstr "Prima del contenuto"
+
+#: src/Admin/Settings_Page.php:146
+#: src/Admin/Settings_Page.php:206
+msgid "After the content"
+msgstr "Dopo il contenuto"
+
+#: src/Admin/Settings_Page.php:150
+msgid "Before the excerpt"
+msgstr "Prima del riassunto"
+
+#: src/Admin/Settings_Page.php:151
+msgid "After the excerpt"
+msgstr "Dopo il riassunto"
+
+#: src/Admin/Settings_Page.php:162
+#: src/Admin/Settings_Page.php:191
+#: src/Fields.php:360
+msgid "Kicker"
+msgstr "Occhiello"
+
+#: src/Admin/Settings_Page.php:163
+#: src/Admin/Settings_Page.php:192
+#: src/Fields.php:371
+#: src/Fields.php:427
+msgid "Subtitle"
+msgstr "Sottotitolo"
+
+#: src/Admin/Settings_Page.php:164
+#: src/Fields.php:382
+msgid "Summary"
+msgstr "Sommario"
+
+#: src/Admin/Settings_Page.php:165
+#: src/Admin/Settings_Page.php:193
+#: src/Fields.php:393
+msgid "Epilogue"
+msgstr "Epilogo"
+
+#: src/Admin/Settings_Page.php:166
+msgid "None"
+msgstr "Nessuno"
+
+#: src/Admin/Settings_Page.php:177
+msgid "Line of text"
+msgstr "Riga di testo"
+
+#: src/Admin/Settings_Page.php:178
+msgid "Paragraph (plain text, line breaks kept)"
+msgstr "Paragrafo (testo semplice, a capo mantenuti)"
+
+#: src/Admin/Settings_Page.php:179
+msgid "Formatted text (bold, italic, links, code)"
+msgstr "Testo formattato (grassetto, corsivo, link, codice)"
+
+#: src/Admin/Settings_Page.php:190
+msgid "None (classes only)"
+msgstr "Nessuno (solo le classi)"
+
+#: src/Admin/Settings_Page.php:204
+msgid "Not in the feed"
+msgstr "Non nel feed"
+
+#: src/Admin/Settings_Page.php:207
+msgid "Appended to the title"
+msgstr "Aggiunto al titolo"
+
+#: src/Admin/Settings_Page.php:218
+msgid "Translate: each translation has its own value"
+msgstr "Traduci: ogni traduzione ha il suo valore"
+
+#: src/Admin/Settings_Page.php:219
+msgid "Copy when the translation is created, then independent"
+msgstr "Copia quando si crea la traduzione, poi indipendente"
+
+#: src/Admin/Settings_Page.php:220
+msgid "Synchronize: the same value in every translation"
+msgstr "Sincronizza: lo stesso valore in tutte le traduzioni"
+
+#: src/Admin/Settings_Page.php:276
+msgid "Field saved."
+msgstr "Campo salvato."
+
+#: src/Admin/Settings_Page.php:277
+msgid "Field deleted. The values saved in the posts were not touched."
+msgstr "Campo eliminato. I valori salvati nei contenuti non sono stati toccati."
+
+#: src/Admin/Settings_Page.php:278
+msgid "Field enabled."
+msgstr "Campo attivato."
+
+#: src/Admin/Settings_Page.php:279
+msgid "Field disabled. Its values stay in the posts."
+msgstr "Campo disattivato. I suoi valori restano nei contenuti."
+
+#: src/Admin/Settings_Page.php:280
+msgid "Order saved."
+msgstr "Ordine salvato."
+
+#: src/Admin/Settings_Page.php:281
+msgid "Settings saved."
+msgstr "Impostazioni salvate."
+
+#: src/Admin/Settings_Page.php:282
+msgid "Field saved. Some tags or attributes of the template are not allowed and were removed."
+msgstr "Campo salvato. Alcuni tag o attributi del template non sono ammessi e sono stati rimossi."
+
+#: src/Admin/Settings_Page.php:300
+msgid "Add an empty field"
+msgstr "Aggiungi un campo vuoto"
+
+#: src/Admin/Settings_Page.php:307
+msgid "There are no fields yet. Start from a preset below: each one creates a field already configured, which you can then change."
+msgstr "Non ci sono ancora campi. Parti da uno dei modelli qui sotto: ognuno crea un campo già configurato, che poi puoi modificare."
+
+#: src/Admin/Settings_Page.php:310
+#: js/blocks.js:70
+#: js/blocks.js:72
+msgid "Field"
+msgstr "Campo"
+
+#: src/Admin/Settings_Page.php:310
+#: src/Admin/Settings_Page.php:606
+msgid "Meta key"
+msgstr "Chiave meta"
+
+#: src/Admin/Settings_Page.php:310
+msgid "Posts with a value"
+msgstr "Contenuti con un valore"
+
+#: src/Admin/Settings_Page.php:310
+#: src/Admin/Settings_Page.php:616
+msgid "Post types"
+msgstr "Tipi di contenuto"
+
+#: src/Admin/Settings_Page.php:310
+#: src/Admin/Settings_Page.php:646
+msgid "Single post"
+msgstr "Vista singola"
+
+#: src/Admin/Settings_Page.php:310
+#: src/Admin/Settings_Page.php:647
+msgid "Cards and lists"
+msgstr "Schede ed elenchi"
+
+#: src/Admin/Settings_Page.php:310
+#: src/Admin/Settings_Page.php:626
+msgid "Status"
+msgstr "Stato"
+
+#: src/Admin/Settings_Page.php:320
+msgid "Defined by code"
+msgstr "Definito dal codice"
+
+#: src/Admin/Settings_Page.php:320
+msgid "View"
+msgstr "Visualizza"
+
+#: src/Admin/Settings_Page.php:323
+msgid "Edit"
+msgstr "Modifica"
+
+#: src/Admin/Settings_Page.php:324
+msgid "Disable"
+msgstr "Disattiva"
+
+#: src/Admin/Settings_Page.php:324
+msgid "Enable"
+msgstr "Attiva"
+
+#: src/Admin/Settings_Page.php:327
+msgid "Move up"
+msgstr "Sposta su"
+
+#: src/Admin/Settings_Page.php:330
+msgid "Move down"
+msgstr "Sposta giù"
+
+#: src/Admin/Settings_Page.php:332
+msgid "Delete this field? The values saved in the posts stay in the database."
+msgstr "Eliminare questo campo? I valori salvati nei contenuti restano nel database."
+
+#: src/Admin/Settings_Page.php:333
+msgid "Delete"
+msgstr "Elimina"
+
+#: src/Admin/Settings_Page.php:342
+#: src/Admin/Settings_Page.php:626
+msgid "Enabled"
+msgstr "Attivo"
+
+#: src/Admin/Settings_Page.php:342
+msgid "Disabled"
+msgstr "Disattivato"
+
+#: src/Admin/Settings_Page.php:363
+msgid "Drawn by the theme"
+msgstr "Disegnato dal tema"
+
+#. translators: 1: number of posts, 2: meta key, 3: plugin name.
+#: src/Admin/Settings_Page.php:385
+#, php-format
+msgid "%1$s post has a subtitle in %2$s (%3$s)."
+msgid_plural "%1$s posts have a subtitle in %2$s (%3$s)."
+msgstr[0] "%1$s contenuto ha un sottotitolo in %2$s (%3$s)."
+msgstr[1] "%1$s contenuti hanno un sottotitolo in %2$s (%3$s)."
+
+#: src/Admin/Settings_Page.php:390
+msgid "Use these subtitles"
+msgstr "Usa questi sottotitoli"
+
+#: src/Admin/Settings_Page.php:391
+msgid "Nothing is moved or copied: the field reads and writes the same key, so you can go back to the other plugin at any time."
+msgstr "Niente viene spostato o copiato: il campo legge e scrive la stessa chiave, quindi puoi tornare all'altro plugin in qualsiasi momento."
+
+#. translators: %s: plugin name.
+#: src/Admin/Settings_Page.php:412
+#, php-format
+msgid "%s is still active and uses the same key: the field shows twice in the editor and the subtitle may be printed twice. Deactivate it."
+msgstr "%s è ancora attivo e usa la stessa chiave: il campo compare due volte nell'editor e il sottotitolo potrebbe essere stampato due volte. Disattivalo."
+
+#: src/Admin/Settings_Page.php:425
+msgid "Add a field"
+msgstr "Aggiungi un campo"
+
+#: src/Admin/Settings_Page.php:429
+msgid "Empty field"
+msgstr "Campo vuoto"
+
+#: src/Admin/Settings_Page.php:430
+msgid "Subtitle that reads the data of another plugin:"
+msgstr "Sottotitolo che legge i dati di un altro plugin:"
+
+#: src/Admin/Settings_Page.php:446
+msgid "General settings"
+msgstr "Impostazioni generali"
+
+#: src/Admin/Settings_Page.php:451
+msgid "Styles"
+msgstr "Stili"
+
+#: src/Admin/Settings_Page.php:451
+msgid "Load the styles of the plugin. When off, the plugin prints only the classes."
+msgstr "Carica gli stili del plugin. Se spento, il plugin stampa solo le classi."
+
+#: src/Admin/Settings_Page.php:452
+msgid "Subtitles functions"
+msgstr "Funzioni di Subtitles"
+
+#: src/Admin/Settings_Page.php:452
+msgid "Define the_subtitle() and get_the_subtitle() for themes made for Subtitles, when a field uses its preset and no other plugin defines them."
+msgstr "Definisce the_subtitle() e get_the_subtitle() per i temi fatti per Subtitles, quando un campo usa il suo modello e nessun altro plugin le definisce."
+
+#: src/Admin/Settings_Page.php:453
+msgid "Uninstall"
+msgstr "Disinstallazione"
+
+#: src/Admin/Settings_Page.php:453
+msgid "Also delete the values of the fields when the plugin is deleted"
+msgstr "Cancella anche i valori dei campi quando il plugin viene eliminato"
+
+#. translators: 1: meta key, 2: number of posts.
+#: src/Admin/Settings_Page.php:460
+#, php-format
+msgid "%1$s: %2$s posts"
+msgstr "%1$s: %2$s contenuti"
+
+#: src/Admin/Settings_Page.php:465
+msgid "(this key belongs to another plugin too: its data would be lost for that plugin as well)"
+msgstr "(questa chiave appartiene anche a un altro plugin: i dati andrebbero persi anche per quel plugin)"
+
+#: src/Admin/Settings_Page.php:469
+msgid "Off by default: the values are your content. Only the fields of this page are concerned, never those defined by code."
+msgstr "Spento di default: i valori sono il tuo contenuto. Riguarda solo i campi di questa pagina, mai quelli definiti dal codice."
+
+#: src/Admin/Settings_Page.php:474
+msgid "Save settings"
+msgstr "Salva le impostazioni"
+
+#: src/Admin/Settings_Page.php:505
+msgid "Theme"
+msgstr "Tema"
+
+#. translators: 1: theme name, 2: "block theme" or "classic theme".
+#: src/Admin/Settings_Page.php:508
+#, php-format
+msgid "Active theme: %1$s (%2$s)."
+msgstr "Tema attivo: %1$s (%2$s)."
+
+#: src/Admin/Settings_Page.php:510
+msgid "block theme"
+msgstr "tema a blocchi"
+
+#: src/Admin/Settings_Page.php:510
+msgid "classic theme"
+msgstr "tema classico"
+
+#: src/Admin/Settings_Page.php:516
+msgid "every position"
+msgstr "tutte le posizioni"
+
+#: src/Admin/Settings_Page.php:522
+msgid "The theme declares that it draws by itself:"
+msgstr "Il tema dichiara di disegnare da sé:"
+
+#: src/Admin/Settings_Page.php:524
+msgid "The theme has its own styles: the stylesheet of the plugin is not loaded."
+msgstr "Il tema ha i suoi stili: il foglio di stile del plugin non viene caricato."
+
+#: src/Admin/Settings_Page.php:527
+msgid "The theme does not declare support for Subtle Titles: the plugin prints the fields in the positions you choose."
+msgstr "Il tema non dichiara il supporto per Subtle Titles: il plugin stampa i campi nelle posizioni che scegli."
+
+#: src/Admin/Settings_Page.php:530
+msgid "The theme draws the subtitle of Subtitles by itself (subtitle_view_supported): a field with the Subtitles preset is not printed in the title positions."
+msgstr "Il tema disegna da sé il sottotitolo di Subtitles (subtitle_view_supported): un campo con il modello Subtitles non viene stampato nelle posizioni del titolo."
+
+#: src/Admin/Settings_Page.php:533
+msgid "In a classic theme the positions of the title put the field inside the title element, as an inline element. Some themes also use the title in attributes, where the field would appear as text: in cards and lists the default is \"None\"."
+msgstr "In un tema classico le posizioni del titolo mettono il campo dentro l'elemento del titolo, come elemento in linea. Alcuni temi usano il titolo anche negli attributi, dove il campo comparirebbe come testo: in schede ed elenchi il default è \"Nessuna\"."
+
+#: src/Admin/Settings_Page.php:556
+msgid "This field does not exist."
+msgstr "Questo campo non esiste."
+
+#: src/Admin/Settings_Page.php:570
+msgid "New field"
+msgstr "Nuovo campo"
+
+#: src/Admin/Settings_Page.php:571
+msgid "All fields"
+msgstr "Tutti i campi"
+
+#: src/Admin/Settings_Page.php:573
+msgid "This field is defined by code (a theme or a plugin): it can be changed only there."
+msgstr "Questo campo è definito dal codice (un tema o un plugin): si può modificare solo lì."
+
+#: src/Admin/Settings_Page.php:587
+msgid "General"
+msgstr "Generale"
+
+#: src/Admin/Settings_Page.php:588
+msgid "Editor"
+msgstr "Editor"
+
+#: src/Admin/Settings_Page.php:589
+msgid "Display"
+msgstr "Visualizzazione"
+
+#: src/Admin/Settings_Page.php:590
+msgid "Integrations"
+msgstr "Integrazioni"
+
+#: src/Admin/Settings_Page.php:600
+msgid "Name"
+msgstr "Nome"
+
+#: src/Admin/Settings_Page.php:600
+msgid "Lowercase letters, digits and underscores. Used by the template tags, the shortcode, the block and the REST API: changing it breaks the code that uses it."
+msgstr "Lettere minuscole, cifre e trattini bassi. Lo usano i template tag, lo shortcode, il blocco e la REST API: cambiarlo rompe il codice che lo usa."
+
+#: src/Admin/Settings_Page.php:601
+msgid "Label"
+msgstr "Etichetta"
+
+#: src/Admin/Settings_Page.php:601
+msgid "Shown in the editor and in the settings."
+msgstr "Mostrata nell'editor e nelle impostazioni."
+
+#: src/Admin/Settings_Page.php:602
+msgid "Role"
+msgstr "Ruolo"
+
+#: src/Admin/Settings_Page.php:602
+msgid "The editorial role tells the themes what the field is, whatever its name."
+msgstr "Il ruolo editoriale dice ai temi che cos'è il campo, qualunque sia il suo nome."
+
+#: src/Admin/Settings_Page.php:608
+msgid "Any key, also one that already has values (for example _subtitle of Subtitles)."
+msgstr "Qualsiasi chiave, anche una che ha già dei valori (per esempio _subtitle di Subtitles)."
+
+#. translators: %s: number of posts.
+#: src/Admin/Settings_Page.php:610
+#, php-format
+msgid "Posts with a value for this key now: %s."
+msgstr "Contenuti che ora hanno un valore per questa chiave: %s."
+
+#: src/Admin/Settings_Page.php:615
+msgid "Type"
+msgstr "Tipo"
+
+#: src/Admin/Settings_Page.php:626
+msgid "A disabled field is neither shown nor editable, but its values stay in the posts."
+msgstr "Un campo disattivato non viene mostrato né si può modificare, ma i suoi valori restano nei contenuti."
+
+#: src/Admin/Settings_Page.php:631
+msgid "Placeholder"
+msgstr "Testo segnaposto"
+
+#: src/Admin/Settings_Page.php:632
+msgid "Help text"
+msgstr "Testo di aiuto"
+
+#: src/Admin/Settings_Page.php:632
+msgid "Shown under the field in the editor."
+msgstr "Mostrato sotto il campo nell'editor."
+
+#: src/Admin/Settings_Page.php:635
+msgid "Maximum length"
+msgstr "Lunghezza massima"
+
+#: src/Admin/Settings_Page.php:637
+msgid "In characters of text. 0 = the default of the type (300 for a line, 1000 for the others)."
+msgstr "In caratteri di testo. 0 = il default del tipo (300 per una riga, 1000 per gli altri)."
+
+#: src/Admin/Settings_Page.php:647
+msgid "Home, archives, search results and Query Loop blocks."
+msgstr "Home, archivi, risultati della ricerca e blocchi Query Loop."
+
+#: src/Admin/Settings_Page.php:650
+msgid "Template"
+msgstr "Template"
+
+#: src/Admin/Settings_Page.php:653
+msgid "Empty = the default: a paragraph, or a span inside the title of a classic theme. Placeholders: {value}, {text}, {label}, {name}, {role}, {class}, {post_id}. {value}, {text} and {label} go only between tags."
+msgstr "Vuoto = il default: un paragrafo, o uno span dentro il titolo di un tema classico. Segnaposto: {value}, {text}, {label}, {name}, {role}, {class}, {post_id}. {value}, {text} e {label} vanno solo tra i tag."
+
+#: src/Admin/Settings_Page.php:655
+msgid "Extra classes"
+msgstr "Classi aggiuntive"
+
+#: src/Admin/Settings_Page.php:655
+msgid "Added to {class}, separated by spaces."
+msgstr "Aggiunte a {class}, separate da spazi."
+
+#: src/Admin/Settings_Page.php:656
+msgid "Style"
+msgstr "Stile"
+
+#: src/Admin/Settings_Page.php:661
+msgid "REST API"
+msgstr "REST API"
+
+#: src/Admin/Settings_Page.php:661
+msgid "Public: also in the public reads, and in the extra_fields property"
+msgstr "Pubblico: anche nelle letture pubbliche e nella proprietà extra_fields"
+
+#: src/Admin/Settings_Page.php:661
+msgid "The block editor always reads and writes the field, for the users who can edit the post."
+msgstr "L'editor a blocchi legge e scrive sempre il campo, per gli utenti che possono modificare il contenuto."
+
+#: src/Admin/Settings_Page.php:662
+msgid "Feed"
+msgstr "Feed"
+
+#: src/Admin/Settings_Page.php:664
+msgid "Yoast SEO variable"
+msgstr "Variabile di Yoast SEO"
+
+#: src/Admin/Settings_Page.php:664
+msgid "For example \"subtitle\" registers %%subtitle%% for titles and descriptions. Empty = none."
+msgstr "Per esempio \"subtitle\" registra %%subtitle%% per titoli e descrizioni. Vuoto = nessuna."
+
+#: src/Admin/Settings_Page.php:668
+msgid "Translations (Polylang, WPML)"
+msgstr "Traduzioni (Polylang, WPML)"
+
+#: src/Admin/Settings_Page.php:673
+msgid "Save field"
+msgstr "Salva il campo"
+
+#: src/Admin/Settings_Page.php:686
+msgid "Drawn by the theme: the plugin does not print it here."
+msgstr "Disegnato dal tema: il plugin non lo stampa qui."
+
+#: src/Admin/Settings_Page.php:715
+msgid "Preview"
+msgstr "Anteprima"
+
+#. translators: %s: post title.
+#: src/Admin/Settings_Page.php:718
+#, php-format
+msgid "Saved settings, on \"%s\"."
+msgstr "Impostazioni salvate, su \"%s\"."
+
+#: src/Admin/Settings_Page.php:849
+#: src/Admin/Settings_Page.php:922
+#: src/Admin/Settings_Page.php:966
+msgid "You are not allowed to change these settings."
+msgstr "Non hai i permessi per modificare queste impostazioni."
+
+#: src/Blocks.php:54
+#: js/blocks.js:129
+msgid "Editorial field"
+msgstr "Campo editoriale"
+
+#: src/Fields.php:291
+msgid "The name is required: lowercase letters, digits and underscores."
+msgstr "Il nome è obbligatorio: lettere minuscole, cifre e trattini bassi."
+
+#: src/Fields.php:295
+msgid "Another field already has this name."
+msgstr "Un altro campo ha già questo nome."
+
+#: src/Fields.php:301
+msgid "The label is required."
+msgstr "L'etichetta è obbligatoria."
+
+#: src/Fields.php:304
+msgid "The meta key is required."
+msgstr "La chiave meta è obbligatoria."
+
+#: src/Fields.php:306
+msgid "This meta key belongs to WordPress or to another plugin and cannot be used."
+msgstr "Questa chiave meta appartiene a WordPress o a un altro plugin e non si può usare."
+
+#: src/Fields.php:308
+msgid "Another field already uses this meta key."
+msgstr "Un altro campo usa già questa chiave meta."
+
+#: src/Fields.php:311
+msgid "Choose at least one post type."
+msgstr "Scegli almeno un tipo di contenuto."
+
+#: src/Integrations/Rest.php:56
+msgid "Public editorial fields of the post: value (plain text) and rendered (HTML)."
+msgstr "Campi editoriali pubblici del contenuto: value (testo semplice) e rendered (HTML)."
+
+#. translators: %s: label of the field.
+#: src/Integrations/Yoast.php:59
+#, php-format
+msgid "%s of the post (Subtle Titles)"
+msgstr "%s del contenuto (Subtle Titles)"
+
+#: src/Template.php:60
+msgid "The placeholders {value}, {text} and {label} can go only between tags, not inside an attribute."
+msgstr "I segnaposto {value}, {text} e {label} possono stare solo tra i tag, non dentro un attributo."
+
+#: src/Template.php:63
+msgid "The template must contain {value} or {text}."
+msgstr "Il template deve contenere {value} o {text}."
+
+#: js/blocks.js:74
+msgid "Choose a field"
+msgstr "Scegli un campo"
+
+#: js/blocks.js:82
+msgid "Format"
+msgstr "Formato"
+
+#: js/blocks.js:85
+msgid "With the template of the field"
+msgstr "Con il template del campo"
+
+#: js/blocks.js:86
+msgid "Value only"
+msgstr "Solo il valore"
+
+#: js/blocks.js:87
+msgid "Plain text"
+msgstr "Testo semplice"
+
+#: js/blocks.js:99
+msgid "Choose the field to show in the block settings."
+msgstr "Scegli il campo da mostrare nelle impostazioni del blocco."
+
+#: js/blocks.js:105
+msgid "no value in this post"
+msgstr "nessun valore in questo contenuto"
+
+#: blocks/field/block.json
+msgctxt "block title"
+msgid "Editorial Field"
+msgstr "Campo editoriale"
+
+#: blocks/field/block.json
+msgctxt "block description"
+msgid "Shows an editorial field of the post, such as its subtitle or kicker."
+msgstr "Mostra un campo editoriale del contenuto, come il sottotitolo o l'occhiello."
+
+#: blocks/field/block.json
+msgctxt "block keyword"
+msgid "subtitle"
+msgstr "sottotitolo"
+
+#: blocks/field/block.json
+msgctxt "block keyword"
+msgid "kicker"
+msgstr "occhiello"
+
+#: blocks/field/block.json
+msgctxt "block keyword"
+msgid "summary"
+msgstr "sommario"
+
+#: blocks/field/block.json
+msgctxt "block keyword"
+msgid "epilogue"
+msgstr "epilogo"
