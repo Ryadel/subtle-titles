@@ -65,6 +65,8 @@ Classic themes have no hook above or below the title, so the plugin adds the fie
 
 Then, in the templates: `subtle_titles_the_field( 'subtitle' );` or `subtle_titles_get_fields( array( 'role' => 'subtitle' ) );`.
 
+The full guide for theme developers (positions, declaration, template tags, markup, block themes, themes made for Subtitles) is on [GitHub](https://github.com/Ryadel/subtle-titles/blob/main/docs/theme-integration.md).
+
 = Can I move values from one meta key to another? =
 
 Yes, with WP-CLI: `wp subtle-titles migrate --from=wps_subtitle --to=subtitle --dry-run`, then without `--dry-run`. Values already in the field are never overwritten.

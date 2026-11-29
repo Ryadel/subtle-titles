@@ -11,7 +11,7 @@ where you want without writing code.
 - Reads the data of Subtitles, WP Subtitle, Secondary Title and KIA Subtitle in place.
 - REST API, feeds, Yoast SEO variables, Polylang and WPML, WP-CLI.
 
-See [readme.txt](readme.txt) for the details and the FAQ.
+See [readme.txt](readme.txt) for the details and the FAQ. Theme developers: [docs/theme-integration.md](docs/theme-integration.md).
 
 ## Requirements
 
