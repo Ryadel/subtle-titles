@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-29T14:08:13+00:00\n"
+"POT-Creation-Date: 2026-11-29T14:32:52+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: subtle-titles\n"
@@ -193,7 +193,7 @@ msgid "Field"
 msgstr ""
 
 #: src/Admin/Settings_Page.php:310
-#: src/Admin/Settings_Page.php:606
+#: src/Admin/Settings_Page.php:603
 msgid "Meta key"
 msgstr ""
 
@@ -202,22 +202,22 @@ msgid "Posts with a value"
 msgstr ""
 
 #: src/Admin/Settings_Page.php:310
-#: src/Admin/Settings_Page.php:616
+#: src/Admin/Settings_Page.php:613
 msgid "Post types"
 msgstr ""
 
 #: src/Admin/Settings_Page.php:310
-#: src/Admin/Settings_Page.php:646
+#: src/Admin/Settings_Page.php:654
 msgid "Single post"
 msgstr ""
 
 #: src/Admin/Settings_Page.php:310
-#: src/Admin/Settings_Page.php:647
+#: src/Admin/Settings_Page.php:655
 msgid "Cards and lists"
 msgstr ""
 
 #: src/Admin/Settings_Page.php:310
-#: src/Admin/Settings_Page.php:626
+#: src/Admin/Settings_Page.php:623
 msgid "Status"
 msgstr ""
 
@@ -258,7 +258,7 @@ msgid "Delete"
 msgstr ""
 
 #: src/Admin/Settings_Page.php:342
-#: src/Admin/Settings_Page.php:626
+#: src/Admin/Settings_Page.php:623
 msgid "Enabled"
 msgstr ""
 
@@ -396,169 +396,177 @@ msgstr ""
 msgid "This field does not exist."
 msgstr ""
 
-#: src/Admin/Settings_Page.php:570
+#: src/Admin/Settings_Page.php:567
 msgid "New field"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:571
+#: src/Admin/Settings_Page.php:568
 msgid "All fields"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:573
+#: src/Admin/Settings_Page.php:570
 msgid "This field is defined by code (a theme or a plugin): it can be changed only there."
 msgstr ""
 
-#: src/Admin/Settings_Page.php:587
+#: src/Admin/Settings_Page.php:584
 msgid "General"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:588
+#: src/Admin/Settings_Page.php:585
 msgid "Editor"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:589
+#: src/Admin/Settings_Page.php:586
 msgid "Display"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:590
+#: src/Admin/Settings_Page.php:587
 msgid "Integrations"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:600
+#: src/Admin/Settings_Page.php:597
 msgid "Name"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:600
+#: src/Admin/Settings_Page.php:597
 msgid "Lowercase letters, digits and underscores. Used by the template tags, the shortcode, the block and the REST API: changing it breaks the code that uses it."
 msgstr ""
 
-#: src/Admin/Settings_Page.php:601
+#: src/Admin/Settings_Page.php:598
 msgid "Label"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:601
+#: src/Admin/Settings_Page.php:598
 msgid "Shown in the editor and in the settings."
 msgstr ""
 
-#: src/Admin/Settings_Page.php:602
+#: src/Admin/Settings_Page.php:599
 msgid "Role"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:602
+#: src/Admin/Settings_Page.php:599
 msgid "The editorial role tells the themes what the field is, whatever its name."
 msgstr ""
 
-#: src/Admin/Settings_Page.php:608
+#: src/Admin/Settings_Page.php:605
 msgid "Any key, also one that already has values (for example _subtitle of Subtitles)."
 msgstr ""
 
 #. translators: %s: number of posts.
-#: src/Admin/Settings_Page.php:610
+#: src/Admin/Settings_Page.php:607
 #, php-format
 msgid "Posts with a value for this key now: %s."
 msgstr ""
 
-#: src/Admin/Settings_Page.php:615
+#: src/Admin/Settings_Page.php:612
 msgid "Type"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:626
+#: src/Admin/Settings_Page.php:623
 msgid "A disabled field is neither shown nor editable, but its values stay in the posts."
 msgstr ""
 
-#: src/Admin/Settings_Page.php:631
+#: src/Admin/Settings_Page.php:628
 msgid "Placeholder"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:632
+#: src/Admin/Settings_Page.php:629
 msgid "Help text"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:632
+#: src/Admin/Settings_Page.php:629
 msgid "Shown under the field in the editor."
 msgstr ""
 
+#. translators: 1: number of posts, 2: length in characters.
 #: src/Admin/Settings_Page.php:635
+#, php-format
+msgid "%1$s post has a longer value (up to %2$s characters): it is cut when the post is saved."
+msgid_plural "%1$s posts have a longer value (up to %2$s characters): they are cut when the posts are saved."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/Settings_Page.php:642
 msgid "Maximum length"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:637
+#: src/Admin/Settings_Page.php:644
 msgid "In characters of text. 0 = the default of the type (300 for a line, 1000 for the others)."
 msgstr ""
 
-#: src/Admin/Settings_Page.php:647
+#: src/Admin/Settings_Page.php:655
 msgid "Home, archives, search results and Query Loop blocks."
 msgstr ""
 
-#: src/Admin/Settings_Page.php:650
+#: src/Admin/Settings_Page.php:658
 msgid "Template"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:653
+#: src/Admin/Settings_Page.php:661
 msgid "Empty = the default: a paragraph, or a span inside the title of a classic theme. Placeholders: {value}, {text}, {label}, {name}, {role}, {class}, {post_id}. {value}, {text} and {label} go only between tags."
 msgstr ""
 
-#: src/Admin/Settings_Page.php:655
+#: src/Admin/Settings_Page.php:663
 msgid "Extra classes"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:655
+#: src/Admin/Settings_Page.php:663
 msgid "Added to {class}, separated by spaces."
 msgstr ""
 
-#: src/Admin/Settings_Page.php:656
+#: src/Admin/Settings_Page.php:664
 msgid "Style"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:661
+#: src/Admin/Settings_Page.php:669
 msgid "REST API"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:661
+#: src/Admin/Settings_Page.php:669
 msgid "Public: also in the public reads, and in the extra_fields property"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:661
+#: src/Admin/Settings_Page.php:669
 msgid "The block editor always reads and writes the field, for the users who can edit the post."
 msgstr ""
 
-#: src/Admin/Settings_Page.php:662
+#: src/Admin/Settings_Page.php:670
 msgid "Feed"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:664
+#: src/Admin/Settings_Page.php:672
 msgid "Yoast SEO variable"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:664
+#: src/Admin/Settings_Page.php:672
 msgid "For example \"subtitle\" registers %%subtitle%% for titles and descriptions. Empty = none."
 msgstr ""
 
-#: src/Admin/Settings_Page.php:668
+#: src/Admin/Settings_Page.php:676
 msgid "Translations (Polylang, WPML)"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:673
+#: src/Admin/Settings_Page.php:681
 msgid "Save field"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:686
+#: src/Admin/Settings_Page.php:694
 msgid "Drawn by the theme: the plugin does not print it here."
 msgstr ""
 
-#: src/Admin/Settings_Page.php:715
+#: src/Admin/Settings_Page.php:723
 msgid "Preview"
 msgstr ""
 
 #. translators: %s: post title.
-#: src/Admin/Settings_Page.php:718
+#: src/Admin/Settings_Page.php:726
 #, php-format
 msgid "Saved settings, on \"%s\"."
 msgstr ""
 
-#: src/Admin/Settings_Page.php:849
-#: src/Admin/Settings_Page.php:922
-#: src/Admin/Settings_Page.php:966
+#: src/Admin/Settings_Page.php:878
+#: src/Admin/Settings_Page.php:951
+#: src/Admin/Settings_Page.php:995
 msgid "You are not allowed to change these settings."
 msgstr ""
 

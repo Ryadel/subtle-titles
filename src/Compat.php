@@ -95,6 +95,31 @@ final class Compat {
 	}
 
 	/**
+	 * Posts whose value for a meta key is longer than a length, and the longest value, in characters. A save from the
+	 * editor cuts these values to the maximum length of the field.
+	 *
+	 * @param string $key    Meta key.
+	 * @param int    $length Length in characters; 0 for every non-empty value.
+	 * @return int[] Array with the keys 'count' and 'longest'.
+	 */
+	public static function longer_values( $key, $length = 0 ) {
+		global $wpdb;
+		$cache_key = 'longer_' . md5( $key . '|' . $length );
+		$cached    = wp_cache_get( $cache_key, 'subtle_titles' );
+		if ( is_array( $cached ) ) {
+			return $cached;
+		}
+		// phpcs:ignore WordPress.DB.DirectDatabaseQuery -- a count by key and length, cached.
+		$row    = $wpdb->get_row( $wpdb->prepare( "SELECT COUNT(DISTINCT pm.post_id) AS n, MAX(CHAR_LENGTH(pm.meta_value)) AS longest FROM {$wpdb->postmeta} pm INNER JOIN {$wpdb->posts} p ON p.ID = pm.post_id WHERE pm.meta_key = %s AND CHAR_LENGTH(pm.meta_value) > %d AND p.post_type <> 'revision'", $key, max( 0, (int) $length ) ) );
+		$result = array(
+			'count'   => $row ? (int) $row->n : 0,
+			'longest' => $row ? (int) $row->longest : 0,
+		);
+		wp_cache_set( $cache_key, $result, 'subtle_titles', 60 );
+		return $result;
+	}
+
+	/**
 	 * Defines the_subtitle() and get_the_subtitle() of Subtitles, when the option is on, a field uses the
 	 * Subtitles preset and no other plugin defined them.
 	 *

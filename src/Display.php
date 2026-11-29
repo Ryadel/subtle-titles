@@ -62,7 +62,8 @@ final class Display {
 	}
 
 	/**
-	 * Loads the stylesheet in the head when an enabled field has a style and an automatic position.
+	 * Loads the stylesheet in the head when an enabled field has a style and an automatic position that the theme
+	 * does not draw by itself.
 	 *
 	 * @return void
 	 */
@@ -71,9 +72,14 @@ final class Display {
 			return;
 		}
 		foreach ( Fields::enabled() as $field ) {
-			if ( 'none' !== $field['display']['style'] && ( 'none' !== $field['display']['single'] || 'none' !== $field['display']['list'] ) ) {
-				wp_enqueue_style( self::STYLE );
-				return;
+			if ( 'none' === $field['display']['style'] ) {
+				continue;
+			}
+			foreach ( array( $field['display']['single'], $field['display']['list'] ) as $position ) {
+				if ( 'none' !== $position && ! Theme::renders( $field, $position ) ) {
+					wp_enqueue_style( self::STYLE );
+					return;
+				}
 			}
 		}
 	}

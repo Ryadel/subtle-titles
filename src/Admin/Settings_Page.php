@@ -124,7 +124,7 @@ final class Settings_Page {
 		wp_add_inline_style(
 			Display::STYLE,
 			'.subtle-titles-admin .card{max-width:none}.subtle-titles-admin .st-tabs{margin:16px 0 0}.subtle-titles-admin .st-tab[hidden]{display:none}'
-			. '.subtle-titles-admin .st-preview{background:#fff;border:1px solid #c3c4c7;padding:12px 16px}.subtle-titles-admin .st-code{font-family:monospace}'
+			. '.subtle-titles-admin .st-preview{background:#fff;border:1px solid #c3c4c7;padding:12px 16px}.subtle-titles-admin .st-code{font-family:monospace}.subtle-titles-admin .st-warning{color:#b32d2e}'
 			. '.subtle-titles-admin td .row-actions{position:static}.subtle-titles-admin .st-presets .button{margin:0 6px 6px 0}'
 		);
 	}
@@ -558,11 +558,8 @@ final class Settings_Page {
 			}
 			$raw = $field['display']['template'];
 		} else {
-			$presets = array_merge( Fields::presets(), Fields::compat_presets() );
-			$field   = isset( $presets[ $preset ] ) ? $presets[ $preset ] : Fields::normalize( array( 'post_types' => array( 'post' ) ) );
-			unset( $field['plugin'] );
-			$field['name'] = self::free_name( $field['name'] );
-			$raw           = $field['display']['template'];
+			$field = self::new_field( $preset );
+			$raw   = $field['display']['template'];
 		}
 		$readonly = 'code' === $field['source'];
 		$original = '' !== $name ? $name : '';
@@ -630,11 +627,22 @@ final class Settings_Page {
 		self::tab_open( 'editor', $tabs['editor'] );
 		self::text_row( 'placeholder', __( 'Placeholder', 'subtle-titles' ), $field['placeholder'] );
 		self::text_row( 'description', __( 'Help text', 'subtle-titles' ), $field['description'], __( 'Shown under the field in the editor.', 'subtle-titles' ) );
+		$longer  = '' !== $field['meta_key'] ? Compat::longer_values( $field['meta_key'], Fields::max_length( $field ) ) : array( 'count' => 0 );
+		$warning = '';
+		if ( $longer['count'] ) {
+			$warning = sprintf(
+				/* translators: 1: number of posts, 2: length in characters. */
+				_n( '%1$s post has a longer value (up to %2$s characters): it is cut when the post is saved.', '%1$s posts have a longer value (up to %2$s characters): they are cut when the posts are saved.', $longer['count'], 'subtle-titles' ),
+				number_format_i18n( $longer['count'] ),
+				number_format_i18n( $longer['longest'] )
+			);
+		}
 		printf(
-			'<tr><th scope="row"><label for="st-max">%1$s</label></th><td><input type="number" min="0" max="100000" id="st-max" name="field[type_options][max_length]" value="%2$d" class="small-text"><p class="description">%3$s</p></td></tr>',
+			'<tr><th scope="row"><label for="st-max">%1$s</label></th><td><input type="number" min="0" max="100000" id="st-max" name="field[type_options][max_length]" value="%2$d" class="small-text"><p class="description">%3$s</p>%4$s</td></tr>',
 			esc_html__( 'Maximum length', 'subtle-titles' ),
 			(int) $field['type_options']['max_length'],
-			esc_html__( 'In characters of text. 0 = the default of the type (300 for a line, 1000 for the others).', 'subtle-titles' )
+			esc_html__( 'In characters of text. 0 = the default of the type (300 for a line, 1000 for the others).', 'subtle-titles' ),
+			'' === $warning ? '' : '<p class="description st-warning">' . esc_html( $warning ) . '</p>'
 		);
 		self::tab_close();
 
@@ -785,6 +793,27 @@ final class Settings_Page {
 			echo '<p class="description">' . esc_html( trim( $description ) ) . '</p>';
 		}
 		echo '</td></tr>';
+	}
+
+	/**
+	 * The record proposed by the form of a new field: a preset, or an empty field. For a key that already has values,
+	 * the maximum length is raised to the longest of them, so that a save from the editor cuts nothing.
+	 *
+	 * @param string $preset Preset id, or '' for an empty field.
+	 * @return array
+	 */
+	public static function new_field( $preset ) {
+		$presets = array_merge( Fields::presets(), Fields::compat_presets() );
+		$field   = isset( $presets[ $preset ] ) ? $presets[ $preset ] : Fields::normalize( array( 'post_types' => array( 'post' ) ) );
+		unset( $field['plugin'] );
+		$field['name'] = self::free_name( $field['name'] );
+		if ( '' !== $field['meta_key'] ) {
+			$longest = Compat::longer_values( $field['meta_key'] )['longest'];
+			if ( $longest > Fields::max_length( $field ) ) {
+				$field['type_options']['max_length'] = $longest;
+			}
+		}
+		return $field;
 	}
 
 	/**
