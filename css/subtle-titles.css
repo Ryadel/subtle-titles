@@ -1,0 +1,46 @@
+/* Subtle Titles: preset styles. Colours and sizes are custom properties that a theme can set. */
+.subtle-titles-field {
+	--subtle-titles-accent: currentColor;
+	--subtle-titles-kicker-size: 0.8em;
+	--subtle-titles-subtitle-size: 1.15em;
+	--subtle-titles-rule: currentColor;
+}
+
+/* Inside a title of a classic theme the fields are spans: they still take their own line. */
+span.subtle-titles-pos--title_before,
+span.subtle-titles-pos--title_after,
+span.subtle-titles-pos--list_title_before,
+span.subtle-titles-pos--list_title_after {
+	display: block;
+}
+
+.subtle-titles-style--kicker {
+	color: var(--subtle-titles-accent);
+	font-size: var(--subtle-titles-kicker-size);
+	font-variant: small-caps;
+	font-weight: 600;
+	letter-spacing: 0.06em;
+	text-transform: lowercase;
+	margin-block: 0 0.25em;
+}
+
+.subtle-titles-style--subtitle {
+	font-size: var(--subtle-titles-subtitle-size);
+	font-weight: 300;
+	line-height: 1.4;
+	margin-block: 0.35em 0.75em;
+}
+
+/* Inside a heading, a subtitle is smaller than the heading itself. */
+h1 .subtle-titles-style--subtitle,
+h2 .subtle-titles-style--subtitle,
+h3 .subtle-titles-style--subtitle {
+	font-size: 0.55em;
+}
+
+.subtle-titles-style--epilogue {
+	border-block-start: 1px solid var(--subtle-titles-rule);
+	font-style: italic;
+	margin-block-start: 2em;
+	padding-block-start: 1em;
+}

@@ -1,12 +1,17 @@
-# Subtle Titles: Subtitles & Extra Fields
+# Subtle Titles
 
-Subtitles and other editorial fields for your posts: kicker, subtitle, summary, epilogue, or your own. You choose the
-fields, where they appear and how they look, without writing code. Themes can draw the fields themselves.
+Editorial fields for WordPress posts: a kicker, a subtitle, a summary, an epilogue or fields of your own, shown
+where you want without writing code.
 
-Existing subtitles stay where they are: the plugin can read the data of Subtitles, WP Subtitle, Secondary Title and
-KIA Subtitle.
+- Presets with a position, an HTML template and a style; any post type and meta key.
+- Classic editor and block editor; values saved in the revisions.
+- Automatic positions around the title, the content and the excerpt, in classic and block themes.
+- Template tags, a shortcode, an Editorial Field block and an editable block bindings source.
+- Themes can declare which fields they draw by themselves (`add_theme_support( 'subtle-titles', ... )`).
+- Reads the data of Subtitles, WP Subtitle, Secondary Title and KIA Subtitle in place.
+- REST API, feeds, Yoast SEO variables, Polylang and WPML, WP-CLI.
 
-> **Status:** in development, not released yet.
+See [readme.txt](readme.txt) for the details and the FAQ.
 
 ## Requirements
 
@@ -16,4 +21,4 @@ WordPress 6.8 or later, PHP 7.4 or later.
 
 [GPLv2 or later](license.txt).
 
-Subtle Titles: Subtitles & Extra Fields is developed by [Ryadel](https://www.ryadel.com/).
+Subtle Titles is developed by [Ryadel](https://www.ryadel.com/).
